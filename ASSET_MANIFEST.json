@@ -1,0 +1,599 @@
+[
+  {
+    "file": "assets/ASSET_MANIFEST.md",
+    "bytes": 704,
+    "format": null,
+    "size": null,
+    "frames": null
+  },
+  {
+    "file": "assets/avatars/default_avatar.jpg",
+    "bytes": 157004,
+    "format": "JPEG",
+    "size": [
+      640,
+      640
+    ],
+    "frames": 1
+  },
+  {
+    "file": "assets/backgrounds/anime.jpg",
+    "bytes": 856337,
+    "format": "JPEG",
+    "size": [
+      3840,
+      2160
+    ],
+    "frames": 1
+  },
+  {
+    "file": "assets/backgrounds/animecity.jpg",
+    "bytes": 856337,
+    "format": "JPEG",
+    "size": [
+      3840,
+      2160
+    ],
+    "frames": 1
+  },
+  {
+    "file": "assets/backgrounds/aurora.jpg",
+    "bytes": 652560,
+    "format": "JPEG",
+    "size": [
+      3840,
+      2160
+    ],
+    "frames": 1
+  },
+  {
+    "file": "assets/backgrounds/bluefire.jpg",
+    "bytes": 731384,
+    "format": "JPEG",
+    "size": [
+      3840,
+      2160
+    ],
+    "frames": 1
+  },
+  {
+    "file": "assets/backgrounds/castle.jpg",
+    "bytes": 788824,
+    "format": "JPEG",
+    "size": [
+      3840,
+      2160
+    ],
+    "frames": 1
+  },
+  {
+    "file": "assets/backgrounds/crystal.jpg",
+    "bytes": 824487,
+    "format": "JPEG",
+    "size": [
+      3840,
+      2160
+    ],
+    "frames": 1
+  },
+  {
+    "file": "assets/backgrounds/dragon.jpg",
+    "bytes": 675743,
+    "format": "JPEG",
+    "size": [
+      3840,
+      2160
+    ],
+    "frames": 1
+  },
+  {
+    "file": "assets/backgrounds/fire.jpg",
+    "bytes": 731384,
+    "format": "JPEG",
+    "size": [
+      3840,
+      2160
+    ],
+    "frames": 1
+  },
+  {
+    "file": "assets/backgrounds/forest.jpg",
+    "bytes": 767286,
+    "format": "JPEG",
+    "size": [
+      3840,
+      2160
+    ],
+    "frames": 1
+  },
+  {
+    "file": "assets/backgrounds/galaxy.jpg",
+    "bytes": 847664,
+    "format": "JPEG",
+    "size": [
+      3840,
+      2160
+    ],
+    "frames": 1
+  },
+  {
+    "file": "assets/backgrounds/gold.jpg",
+    "bytes": 734480,
+    "format": "JPEG",
+    "size": [
+      3840,
+      2160
+    ],
+    "frames": 1
+  },
+  {
+    "file": "assets/backgrounds/iceberg.jpg",
+    "bytes": 762555,
+    "format": "JPEG",
+    "size": [
+      3840,
+      2160
+    ],
+    "frames": 1
+  },
+  {
+    "file": "assets/backgrounds/lantern.jpg",
+    "bytes": 734480,
+    "format": "JPEG",
+    "size": [
+      3840,
+      2160
+    ],
+    "frames": 1
+  },
+  {
+    "file": "assets/backgrounds/legenddragon.jpg",
+    "bytes": 675743,
+    "format": "JPEG",
+    "size": [
+      3840,
+      2160
+    ],
+    "frames": 1
+  },
+  {
+    "file": "assets/backgrounds/lights.jpg",
+    "bytes": 1134851,
+    "format": "JPEG",
+    "size": [
+      3840,
+      2160
+    ],
+    "frames": 1
+  },
+  {
+    "file": "assets/backgrounds/mountain.jpg",
+    "bytes": 846863,
+    "format": "JPEG",
+    "size": [
+      3840,
+      2160
+    ],
+    "frames": 1
+  },
+  {
+    "file": "assets/backgrounds/neon.jpg",
+    "bytes": 652560,
+    "format": "JPEG",
+    "size": [
+      3840,
+      2160
+    ],
+    "frames": 1
+  },
+  {
+    "file": "assets/backgrounds/night.jpg",
+    "bytes": 847664,
+    "format": "JPEG",
+    "size": [
+      3840,
+      2160
+    ],
+    "frames": 1
+  },
+  {
+    "file": "assets/backgrounds/sakura.jpg",
+    "bytes": 856337,
+    "format": "JPEG",
+    "size": [
+      3840,
+      2160
+    ],
+    "frames": 1
+  },
+  {
+    "file": "assets/backgrounds/shadow.jpg",
+    "bytes": 883011,
+    "format": "JPEG",
+    "size": [
+      3840,
+      2160
+    ],
+    "frames": 1
+  },
+  {
+    "file": "assets/backgrounds/snowman.jpg",
+    "bytes": 687519,
+    "format": "JPEG",
+    "size": [
+      3840,
+      2160
+    ],
+    "frames": 1
+  },
+  {
+    "file": "assets/backgrounds/stars.jpg",
+    "bytes": 847664,
+    "format": "JPEG",
+    "size": [
+      3840,
+      2160
+    ],
+    "frames": 1
+  },
+  {
+    "file": "assets/backgrounds/village.jpg",
+    "bytes": 764437,
+    "format": "JPEG",
+    "size": [
+      3840,
+      2160
+    ],
+    "frames": 1
+  },
+  {
+    "file": "assets/backgrounds/volcano.jpg",
+    "bytes": 656713,
+    "format": "JPEG",
+    "size": [
+      3840,
+      2160
+    ],
+    "frames": 1
+  },
+  {
+    "file": "assets/backgrounds/winter.jpg",
+    "bytes": 3353033,
+    "format": "JPEG",
+    "size": [
+      3840,
+      2160
+    ],
+    "frames": 1
+  },
+  {
+    "file": "assets/cosmetics/crown.png",
+    "bytes": 387289,
+    "format": "PNG",
+    "size": [
+      768,
+      768
+    ],
+    "frames": 1
+  },
+  {
+    "file": "assets/cosmetics/hat.png",
+    "bytes": 298170,
+    "format": "PNG",
+    "size": [
+      768,
+      768
+    ],
+    "frames": 1
+  },
+  {
+    "file": "assets/cosmetics/wings.png",
+    "bytes": 484781,
+    "format": "PNG",
+    "size": [
+      1024,
+      512
+    ],
+    "frames": 1
+  },
+  {
+    "file": "assets/cosmetics/wings_fire.png",
+    "bytes": 325033,
+    "format": "PNG",
+    "size": [
+      1024,
+      512
+    ],
+    "frames": 1
+  },
+  {
+    "file": "assets/cosmetics/wings_purple.png",
+    "bytes": 369745,
+    "format": "PNG",
+    "size": [
+      1024,
+      512
+    ],
+    "frames": 1
+  },
+  {
+    "file": "assets/items/animated/bone.gif",
+    "bytes": 962990,
+    "format": "GIF",
+    "size": [
+      480,
+      640
+    ],
+    "frames": 10
+  },
+  {
+    "file": "assets/items/animated/cowboy_hat.gif",
+    "bytes": 786349,
+    "format": "GIF",
+    "size": [
+      480,
+      640
+    ],
+    "frames": 10
+  },
+  {
+    "file": "assets/items/animated/crystal.gif",
+    "bytes": 883756,
+    "format": "GIF",
+    "size": [
+      480,
+      640
+    ],
+    "frames": 10
+  },
+  {
+    "file": "assets/items/animated/glove.gif",
+    "bytes": 831829,
+    "format": "GIF",
+    "size": [
+      480,
+      640
+    ],
+    "frames": 10
+  },
+  {
+    "file": "assets/items/animated/gold_crown.gif",
+    "bytes": 1205132,
+    "format": "GIF",
+    "size": [
+      480,
+      640
+    ],
+    "frames": 10
+  },
+  {
+    "file": "assets/items/animated/lucky_amulet.gif",
+    "bytes": 847096,
+    "format": "GIF",
+    "size": [
+      480,
+      640
+    ],
+    "frames": 10
+  },
+  {
+    "file": "assets/items/animated/ticket.gif",
+    "bytes": 861942,
+    "format": "GIF",
+    "size": [
+      480,
+      640
+    ],
+    "frames": 10
+  },
+  {
+    "file": "assets/items/animated/wings.gif",
+    "bytes": 1060940,
+    "format": "GIF",
+    "size": [
+      480,
+      640
+    ],
+    "frames": 10
+  },
+  {
+    "file": "assets/items/bone.jpg",
+    "bytes": 1366638,
+    "format": "JPEG",
+    "size": [
+      3840,
+      3840
+    ],
+    "frames": 1
+  },
+  {
+    "file": "assets/items/cowboy_hat.jpg",
+    "bytes": 1238095,
+    "format": "JPEG",
+    "size": [
+      3840,
+      3840
+    ],
+    "frames": 1
+  },
+  {
+    "file": "assets/items/crystal.jpg",
+    "bytes": 1422474,
+    "format": "JPEG",
+    "size": [
+      3840,
+      3840
+    ],
+    "frames": 1
+  },
+  {
+    "file": "assets/items/crystal.png",
+    "bytes": 391577,
+    "format": "PNG",
+    "size": [
+      640,
+      640
+    ],
+    "frames": 1
+  },
+  {
+    "file": "assets/items/default_item.jpg",
+    "bytes": 192920,
+    "format": "JPEG",
+    "size": [
+      1000,
+      760
+    ],
+    "frames": 1
+  },
+  {
+    "file": "assets/items/enchant_book.png",
+    "bytes": 274195,
+    "format": "PNG",
+    "size": [
+      640,
+      640
+    ],
+    "frames": 1
+  },
+  {
+    "file": "assets/items/glove.jpg",
+    "bytes": 1335211,
+    "format": "JPEG",
+    "size": [
+      3840,
+      3840
+    ],
+    "frames": 1
+  },
+  {
+    "file": "assets/items/gold_crown.jpg",
+    "bytes": 1720900,
+    "format": "JPEG",
+    "size": [
+      3840,
+      3840
+    ],
+    "frames": 1
+  },
+  {
+    "file": "assets/items/lucky_amulet.jpg",
+    "bytes": 1331860,
+    "format": "JPEG",
+    "size": [
+      3840,
+      3840
+    ],
+    "frames": 1
+  },
+  {
+    "file": "assets/items/ticket.jpg",
+    "bytes": 1470707,
+    "format": "JPEG",
+    "size": [
+      3840,
+      3840
+    ],
+    "frames": 1
+  },
+  {
+    "file": "assets/items/totem.png",
+    "bytes": 266330,
+    "format": "PNG",
+    "size": [
+      640,
+      640
+    ],
+    "frames": 1
+  },
+  {
+    "file": "assets/items/wings.jpg",
+    "bytes": 1679392,
+    "format": "JPEG",
+    "size": [
+      3840,
+      3840
+    ],
+    "frames": 1
+  },
+  {
+    "file": "assets/ui/bandit_banner.jpg",
+    "bytes": 217011,
+    "format": "JPEG",
+    "size": [
+      1600,
+      900
+    ],
+    "frames": 1
+  },
+  {
+    "file": "assets/ui/chest_banner.jpg",
+    "bytes": 249977,
+    "format": "JPEG",
+    "size": [
+      1600,
+      900
+    ],
+    "frames": 1
+  },
+  {
+    "file": "assets/ui/profile_banner.jpg",
+    "bytes": 195667,
+    "format": "JPEG",
+    "size": [
+      1200,
+      820
+    ],
+    "frames": 1
+  },
+  {
+    "file": "assets/ui/pvp_banner.jpg",
+    "bytes": 371285,
+    "format": "JPEG",
+    "size": [
+      1920,
+      900
+    ],
+    "frames": 1
+  },
+  {
+    "file": "assets/ui/referral_banner.jpg",
+    "bytes": 320712,
+    "format": "JPEG",
+    "size": [
+      1920,
+      900
+    ],
+    "frames": 1
+  },
+  {
+    "file": "assets/ui/roulette_banner.jpg",
+    "bytes": 252536,
+    "format": "JPEG",
+    "size": [
+      1600,
+      900
+    ],
+    "frames": 1
+  },
+  {
+    "file": "assets/ui/welcome_animated.gif",
+    "bytes": 2054597,
+    "format": "GIF",
+    "size": [
+      720,
+      405
+    ],
+    "frames": 12
+  },
+  {
+    "file": "assets/ui/welcome_banner.jpg",
+    "bytes": 480557,
+    "format": "JPEG",
+    "size": [
+      1920,
+      900
+    ],
+    "frames": 1
+  }
+]

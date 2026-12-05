@@ -5,7 +5,7 @@
 - `assets/backgrounds/` — qishki profil fonlari (3840×2160 eksport o‘lchami).
 - `assets/cosmetics/` — shlyapa, toj va yorqin qanotlar (transparent PNG).
 - `assets/ui/` — welcome, PvP, do‘kon, bandit, ruletka, sandiq, profil va referal bannerlari.
-- `assets/items/` — do‘kon/bozor buyum preview rasmlari.
+- `assets/items/` — 8 ta standart buyum uchun alohida 4K preview va animatsiyali GIF rasmlar.
 - `assets/avatars/` — fallback profil rasmi.
 - `assets/ASSET_MANIFEST.md` — assetlar ro‘yxati va aniqlik haqida eslatma.
 
@@ -29,5 +29,5 @@
 ## Muhim
 - `assets/` papkasi `main.py` bilan yonma-yon turishi shart. Fayllar lokal o‘qiladi, internetdagi rasm havolalariga bog‘liq emas.
 - Telegram profil avatari mavjud bo‘lsa, u profil kartasida ishlatiladi; bo‘lmasa kodning fallback ko‘rinishi ishlaydi.
-- Admin yoki foydalanuvchi buyumga Telegram `image_file_id` biriktirgan bo‘lsa, u lokal preview rasmdan ustun turadi.
-- Fonlar 3840×2160 piksel o‘lchamida eksport qilingan. Asosiy generatsiya tasviri kichikroq o‘lchamda bo‘lgani sababli 4K fayl o‘lchami AI-native 4K tafsilot degani emas; bu 4K eksport/upscale hisoblanadi.
+- Standart buyumlarda mos lokal rasm/GIF ustuvor bo‘ladi; eski Telegram `image_file_id` noto‘g‘ri rasmni ko‘rsatmaydi. Maxsus buyumlarda admin biriktirgan `image_file_id` ishlatiladi, rasm bo‘lmasa boshqa buyumning rasmi bilan almashtirilmaydi.
+- Fonlar 3840×2160, buyum previewlari 3840×3840, profil/PvP/event kartalari 4K kenglikda eksport qilingan.  Asosiy generatsiya tasviri kichikroq o‘lchamda bo‘lgani sababli 4K fayl o‘lchami AI-native 4K tafsilot degani emas; bu 4K eksport/upscale hisoblanadi.
