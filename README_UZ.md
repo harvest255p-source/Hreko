@@ -1,38 +1,33 @@
-# Hreko Casic — Telegram bot
+# HREKO CASIC — Winter Season 1.3 + Visual Assets
 
-O‘zbek tilidagi virtual ball va mini-o‘yinlar boti. Balans haqiqiy pul emas, pulga chiqarilmaydi. O‘yinlar bepul urinish bilan ishlaydi; foydalanuvchi ball tikmaydi va balansini o‘yinda yo‘qotmaydi.
+## Fayllar
+- `main.py` — bot kodi; grafikalarni yonidagi `assets/` papkasidan o‘qiydi.
+- `assets/backgrounds/` — qishki profil fonlari (3840×2160 eksport o‘lchami).
+- `assets/cosmetics/` — shlyapa, toj va yorqin qanotlar (transparent PNG).
+- `assets/ui/` — welcome, PvP, do‘kon, bandit, ruletka, sandiq, profil va referal bannerlari.
+- `assets/items/` — do‘kon/bozor buyum preview rasmlari.
+- `assets/avatars/` — fallback profil rasmi.
+- `assets/ASSET_MANIFEST.md` — assetlar ro‘yxati va aniqlik haqida eslatma.
 
-## O‘rnatish
-1. Python 3.10 yoki yangiroq versiya o‘rnating.
-2. `pip install -r requirements.txt`
-3. `.env.example` faylidan `.env` nusxa yarating.
-4. `.env` ichiga BotFather tokenini `BOT_TOKEN` qatoriga, admin Telegram ID raqamini `ADMIN_IDS` qatoriga yozing.
-5. `python main.py`
+## O‘rnatish (Termux / Linux / VPS)
+1. `main.py` va butun `assets/` papkasini bir papkada saqlang.
+2. Mavjud `.env` va `saver.db` fayllaringizni o‘sha papkada qoldiring. Ularni o‘chirib yubormang.
+3. Kutubxonalarni o‘rnating:
+   ```bash
+   pip install -r requirements.txt
+   ```
+4. `.env` faylida kamida quyidagilar bo‘lsin:
+   ```env
+   BOT_TOKEN=TELEGRAM_BOT_TOKEN
+   ADMIN_IDS=123456789
+   ```
+5. Ishga tushiring:
+   ```bash
+   python main.py
+   ```
 
-`.env` namunasi:
-
-```env
-BOT_TOKEN=123456:ABC_yangi_tokeningiz
-ADMIN_IDS=8681116778
-DB_PATH=saver.db
-```
-
-Tokenni hech kimga yubormang va ochiq guruhga joylamang.
-
-## Admin
-- `/admin` — inline admin panel
-- `/addpoints ID MIQDOR` — ball qo‘shish
-- `/takepoints ID MIQDOR` — ball ayirish (balansdan ortiq ayirilmaydi)
-- `/promo KOD BALL FOYDALANISH_SONI` — promo yaratish
-- `/channels @kanal1 @kanal2` — majburiy obuna kanallari
-
-Majburiy obunani tekshirish uchun bot kanal(lar)da administrator bo‘lishi kerak.
-
-## Telegram Stars
-Stars paketlari bot ichida ko‘rsatiladi. To‘lov `XTR` valyutasida yuboriladi. Telegram muvaffaqiyatli to‘lovni tasdiqlagach bonus avtomatik balansga yoziladi va adminlarga xabar yuboriladi. Bir to‘lov ikki marta hisoblanishidan himoya mavjud.
-
-## Eski baza
-ZIP ichiga `saver.db` qo‘shilmagan — mavjud bazangiz tasodifan ustidan yozilmaydi. Eski `saver.db` faylingizni `main.py` bilan bir papkaga joylang. Yangi `main.py` eski `shop_items` jadvalidagi buyumlar va inventar IDlarini yangi tuzilishga ko‘chiradi; mavjud foydalanuvchi balanslari saqlanadi. Eski baza bo‘lmasa, bot o‘zi yangi baza yaratadi.
-
-## Eslatma
-Bu loyiha pul tikish, pul yutish yoki pul yechish funksiyalarini o‘z ichiga olmaydi. Stars — botni qo‘llab-quvvatlash to‘lovi; bonus ballar faqat bot ichidagi virtual funksiyalar uchun.
+## Muhim
+- `assets/` papkasi `main.py` bilan yonma-yon turishi shart. Fayllar lokal o‘qiladi, internetdagi rasm havolalariga bog‘liq emas.
+- Telegram profil avatari mavjud bo‘lsa, u profil kartasida ishlatiladi; bo‘lmasa kodning fallback ko‘rinishi ishlaydi.
+- Admin yoki foydalanuvchi buyumga Telegram `image_file_id` biriktirgan bo‘lsa, u lokal preview rasmdan ustun turadi.
+- Fonlar 3840×2160 piksel o‘lchamida eksport qilingan. Asosiy generatsiya tasviri kichikroq o‘lchamda bo‘lgani sababli 4K fayl o‘lchami AI-native 4K tafsilot degani emas; bu 4K eksport/upscale hisoblanadi.
